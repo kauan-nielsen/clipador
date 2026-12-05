@@ -1,0 +1,6 @@
+{
+  "identifier": "workspace",
+  "description": "Janela local do catálogo de projetos",
+  "windows": ["main"],
+  "permissions": []
+}
